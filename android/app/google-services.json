@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "208899333934",
+    "project_id": "api-testing-tool-updated-ee21a",
+    "storage_bucket": "api-testing-tool-updated-ee21a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:208899333934:android:043c7693033dbe13c3e4bf",
+        "android_client_info": {
+          "package_name": "com.shreya.apitestingtool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "208899333934-tl7u76e748ldeb4tqpknfiocpgm53sct.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmi4cOv5aLmEgakM_hAqjdAosV8Ku8v7A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "208899333934-tl7u76e748ldeb4tqpknfiocpgm53sct.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "208899333934-fc6bainjol96jbcif53u96ghut236lo4.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.apiTestingTool"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
